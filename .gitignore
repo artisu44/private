@@ -1,0 +1,25 @@
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python (in case any reproducibility scripts get added later)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# mpmath / numerical artifacts
+*.log
+*.tmp
+*.bak
+
+# Local-only sandbox files
+private/
+internal/
+draft-*/
